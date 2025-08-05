@@ -1,0 +1,5 @@
+# adding animations 
+h1:hover { 
+  color: rgb(255, 0, 115);
+  transition: 0.3s;
+}

@@ -1,0 +1,3 @@
+# guid search engine (seo)
+User-agent: *
+Allow: /
